@@ -75,7 +75,7 @@ Todos los procesos aleatorios usan `random_state = 42`, así que los resultados 
 ## 5. Avance
 
 - [x] Estructura del repositorio y dataset original
-- [ ] 01 — Análisis exploratorio
+- [x] 01 — Análisis exploratorio
 - [ ] 02 — Preprocesamiento
 - [ ] 03 — KNN
 - [ ] 04 — Clustering jerárquico
