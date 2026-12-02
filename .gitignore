@@ -13,3 +13,6 @@ env/
 Thumbs.db
 .vscode/
 .idea/
+
+# Modelos entrenados (se regeneran al ejecutar los notebooks)
+*.joblib
