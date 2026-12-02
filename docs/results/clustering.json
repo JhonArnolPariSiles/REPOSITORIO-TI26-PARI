@@ -1,0 +1,351 @@
+{
+  "k": 4,
+  "metodo": "ward",
+  "variables": [
+    "Ascites",
+    "Hepatomegaly",
+    "Spiders",
+    "Edema",
+    "Bilirubin",
+    "Cholesterol",
+    "Albumin",
+    "Copper",
+    "Alk_Phos",
+    "SGOT",
+    "Tryglicerides",
+    "Platelets",
+    "Prothrombin"
+  ],
+  "comparacion": [
+    {
+      "enlace": "ward",
+      "k": 2,
+      "silhouette": 0.11452561522545981,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 43.733333333333334,
+      "max_grupo_%": 56.266666666666666
+    },
+    {
+      "enlace": "ward",
+      "k": 3,
+      "silhouette": 0.09870651971098311,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 20.633333333333333,
+      "max_grupo_%": 56.266666666666666
+    },
+    {
+      "enlace": "ward",
+      "k": 4,
+      "silhouette": 0.11621429472361172,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 5.733333333333333,
+      "max_grupo_%": 56.266666666666666
+    },
+    {
+      "enlace": "ward",
+      "k": 5,
+      "silhouette": 0.09595102627763571,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 5.733333333333333,
+      "max_grupo_%": 35.833333333333336
+    },
+    {
+      "enlace": "ward",
+      "k": 6,
+      "silhouette": 0.1016547115594262,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 4.766666666666667,
+      "max_grupo_%": 31.066666666666666
+    },
+    {
+      "enlace": "ward",
+      "k": 7,
+      "silhouette": 0.10867657667214659,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 3.2666666666666666,
+      "max_grupo_%": 31.066666666666666
+    },
+    {
+      "enlace": "ward",
+      "k": 8,
+      "silhouette": 0.10116328562565316,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 3.2666666666666666,
+      "max_grupo_%": 23.1
+    },
+    {
+      "enlace": "ward",
+      "k": 9,
+      "silhouette": 0.09102767129112593,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 3.2666666666666666,
+      "max_grupo_%": 23.1
+    },
+    {
+      "enlace": "ward",
+      "k": 10,
+      "silhouette": 0.08742112733277421,
+      "cofenetica": 0.3995009131346315,
+      "min_grupo_%": 3.2666666666666666,
+      "max_grupo_%": 23.1
+    },
+    {
+      "enlace": "complete",
+      "k": 2,
+      "silhouette": 0.10780900320305441,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 39.5,
+      "max_grupo_%": 60.5
+    },
+    {
+      "enlace": "complete",
+      "k": 3,
+      "silhouette": 0.09329936092192133,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 7.433333333333334,
+      "max_grupo_%": 60.5
+    },
+    {
+      "enlace": "complete",
+      "k": 4,
+      "silhouette": 0.09664286502891291,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 0.3,
+      "max_grupo_%": 60.2
+    },
+    {
+      "enlace": "complete",
+      "k": 5,
+      "silhouette": 0.08555286332089221,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 0.3,
+      "max_grupo_%": 60.2
+    },
+    {
+      "enlace": "complete",
+      "k": 6,
+      "silhouette": 0.019877534961006305,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 0.3,
+      "max_grupo_%": 52.86666666666667
+    },
+    {
+      "enlace": "complete",
+      "k": 7,
+      "silhouette": 0.01967532666619409,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 52.86666666666667
+    },
+    {
+      "enlace": "complete",
+      "k": 8,
+      "silhouette": 0.020227062773418594,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 52.86666666666667
+    },
+    {
+      "enlace": "complete",
+      "k": 9,
+      "silhouette": 0.021514017421847324,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 52.86666666666667
+    },
+    {
+      "enlace": "complete",
+      "k": 10,
+      "silhouette": 0.028143855116066496,
+      "cofenetica": 0.39180565713573023,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 45.2
+    },
+    {
+      "enlace": "average",
+      "k": 2,
+      "silhouette": 0.4592359922171072,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.3,
+      "max_grupo_%": 99.7
+    },
+    {
+      "enlace": "average",
+      "k": 3,
+      "silhouette": 0.36726987673029693,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.3,
+      "max_grupo_%": 99.23333333333333
+    },
+    {
+      "enlace": "average",
+      "k": 4,
+      "silhouette": 0.2830325383379721,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.3,
+      "max_grupo_%": 95.46666666666667
+    },
+    {
+      "enlace": "average",
+      "k": 5,
+      "silhouette": 0.19375596143333526,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.16666666666666666,
+      "max_grupo_%": 95.3
+    },
+    {
+      "enlace": "average",
+      "k": 6,
+      "silhouette": 0.19080893669033958,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 95.3
+    },
+    {
+      "enlace": "average",
+      "k": 7,
+      "silhouette": 0.16311071318877154,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 94.66666666666667
+    },
+    {
+      "enlace": "average",
+      "k": 8,
+      "silhouette": 0.15612739657605387,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 94.66666666666667
+    },
+    {
+      "enlace": "average",
+      "k": 9,
+      "silhouette": 0.1444563872772176,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 94.66666666666667
+    },
+    {
+      "enlace": "average",
+      "k": 10,
+      "silhouette": 0.154421538782658,
+      "cofenetica": 0.7606776658250322,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 86.16666666666667
+    },
+    {
+      "enlace": "single",
+      "k": 2,
+      "silhouette": 0.44580958139386406,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 99.93333333333334
+    },
+    {
+      "enlace": "single",
+      "k": 3,
+      "silhouette": 0.42409359722343515,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.06666666666666667,
+      "max_grupo_%": 99.63333333333334
+    },
+    {
+      "enlace": "single",
+      "k": 4,
+      "silhouette": 0.3412682961918493,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.03333333333333333,
+      "max_grupo_%": 99.6
+    },
+    {
+      "enlace": "single",
+      "k": 5,
+      "silhouette": 0.2820171529518555,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.03333333333333333,
+      "max_grupo_%": 99.56666666666666
+    },
+    {
+      "enlace": "single",
+      "k": 6,
+      "silhouette": 0.20428127981615304,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.03333333333333333,
+      "max_grupo_%": 99.53333333333333
+    },
+    {
+      "enlace": "single",
+      "k": 7,
+      "silhouette": 0.18917473684871197,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.03333333333333333,
+      "max_grupo_%": 99.5
+    },
+    {
+      "enlace": "single",
+      "k": 8,
+      "silhouette": 0.1815964909943202,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.03333333333333333,
+      "max_grupo_%": 99.46666666666667
+    },
+    {
+      "enlace": "single",
+      "k": 9,
+      "silhouette": 0.17562651066575521,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.03333333333333333,
+      "max_grupo_%": 99.43333333333334
+    },
+    {
+      "enlace": "single",
+      "k": 10,
+      "silhouette": 0.16462547178435094,
+      "cofenetica": 0.6809851463027624,
+      "min_grupo_%": 0.03333333333333333,
+      "max_grupo_%": 99.4
+    }
+  ],
+  "silhouette_ward_k4": 0.11621429472361172,
+  "ari_estadio": 0.022672674362796838,
+  "estabilidad_ari": [
+    0.5402082071067829,
+    0.4511491869557135,
+    0.544810378905876,
+    0.8786781100231713
+  ],
+  "perfiles": [
+    {
+      "cluster": 1,
+      "perfil": "Compensado / leve",
+      "n": 1688,
+      "mortalidad_%": 31.5,
+      "% estadio 3": 27.9
+    },
+    {
+      "cluster": 2,
+      "perfil": "Ascitis + ara\u00f1as vasculares",
+      "n": 693,
+      "mortalidad_%": 27.6,
+      "% estadio 3": 31.6
+    },
+    {
+      "cluster": 3,
+      "perfil": "Colest\u00e1sico severo",
+      "n": 172,
+      "mortalidad_%": 73.3,
+      "% estadio 3": 34.9
+    },
+    {
+      "cluster": 4,
+      "perfil": "Descompensado con edema",
+      "n": 447,
+      "mortalidad_%": 58.6,
+      "% estadio 3": 65.8
+    }
+  ],
+  "pca_var": [
+    0.220547849530505,
+    0.14965490843132764
+  ]
+}
