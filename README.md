@@ -81,4 +81,4 @@ Todos los procesos aleatorios usan `random_state = 42`, así que los resultados 
 - [x] 04 — Clustering jerárquico
 - [x] 05 — SARSA
 - [x] 06 — Comparación de modelos
-- [ ] Informe final y presentación
+- [x] Informe final y presentación
