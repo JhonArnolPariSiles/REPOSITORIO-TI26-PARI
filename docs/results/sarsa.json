@@ -1,0 +1,374 @@
+{
+  "calibracion": [
+    {
+      "Estadio": 1,
+      "riesgo_mensual_evento": 0.00348784418861194,
+      "prob_mensual_alarma": 0.06975206611570248,
+      "prob_inicial": 0.31382923539786284,
+      "lab_acierta (recall KNN)": 0.7801652892561983
+    },
+    {
+      "Estadio": 2,
+      "riesgo_mensual_evento": 0.0051580094888040605,
+      "prob_mensual_alarma": 0.11396614268440144,
+      "prob_inicial": 0.343189127502853,
+      "lab_acierta (recall KNN)": 0.7719033232628398
+    },
+    {
+      "Estadio": 3,
+      "riesgo_mensual_evento": 0.010932320876309558,
+      "prob_mensual_alarma": 0.30127041742286753,
+      "prob_inicial": 0.34298163709928414,
+      "lab_acierta (recall KNN)": 0.8472012102874432
+    }
+  ],
+  "recompensas": {
+    "cost_lab": -1.0,
+    "cost_full": -4.0,
+    "cost_refer": -6.0,
+    "refer_ok": 25.0,
+    "refer_wrong": -10.0,
+    "detect_progression": 5.0,
+    "untreated_stage3": -1.5,
+    "event": -60.0,
+    "survive": 10.0
+  },
+  "hiperparametros": {
+    "episodes": 50000,
+    "alpha": 0.1,
+    "alpha_end": 0.005,
+    "gamma": 0.95,
+    "eps_start": 1.0,
+    "eps_end": 0.05,
+    "eps_decay_frac": 0.6,
+    "eps": "1.0 -> 0.05",
+    "alpha_sched": "0.1 -> 0.005"
+  },
+  "evolucion": {
+    "Inicio (ep. 1-1000)": {
+      "recompensa media": -72.213,
+      "\u03b5 medio": 0.9841824999999998,
+      "% derivaci\u00f3n correcta": 63.9,
+      "% descompensaci\u00f3n": 9.9,
+      "% con derivaci\u00f3n innecesaria": 59.099999999999994,
+      "% Observar": 22.150248343163216,
+      "% Laboratorio": 21.878061609995385,
+      "% Evaluaci\u00f3n completa": 23.006889961527317,
+      "% Derivar a hepatolog\u00eda": 32.964800085314074
+    },
+    "Medio (ep. 20000-21000)": {
+      "recompensa media": -25.2475,
+      "\u03b5 medio": 0.35084916666666677,
+      "% derivaci\u00f3n correcta": 66.0,
+      "% descompensaci\u00f3n": 7.3,
+      "% con derivaci\u00f3n innecesaria": 51.5,
+      "% Observar": 29.30034451225927,
+      "% Laboratorio": 25.004612593273823,
+      "% Evaluaci\u00f3n completa": 10.170232713935079,
+      "% Derivar a hepatolog\u00eda": 35.52481018053182
+    },
+    "Final (\u00faltimos 1000)": {
+      "recompensa media": -0.5805,
+      "\u03b5 medio": 0.05000000000000001,
+      "% derivaci\u00f3n correcta": 67.30000000000001,
+      "% descompensaci\u00f3n": 8.0,
+      "% con derivaci\u00f3n innecesaria": 14.799999999999999,
+      "% Observar": 30.30668027043121,
+      "% Laboratorio": 24.32775800184976,
+      "% Evaluaci\u00f3n completa": 5.000603811307876,
+      "% Derivar a hepatolog\u00eda": 40.36495791641116
+    }
+  },
+  "comparacion": [
+    {
+      "index": "Aleatoria",
+      "reward_mean": -74.51,
+      "reward_std": 84.71,
+      "derivado_correcto": 64.37,
+      "descompensacion": 8.73,
+      "fin_seguimiento": 26.9,
+      "con_derivacion_innecesaria": 60.83,
+      "% Observar": 24.99,
+      "% Laboratorio": 25.0,
+      "% Evaluaci\u00f3n completa": 25.05,
+      "% Derivar a hepatolog\u00eda": 24.96
+    },
+    {
+      "index": "Solo observar",
+      "reward_mean": -37.09,
+      "reward_std": 34.01,
+      "derivado_correcto": 0.0,
+      "descompensacion": 24.47,
+      "fin_seguimiento": 75.53,
+      "con_derivacion_innecesaria": 0.0,
+      "% Observar": 100.0,
+      "% Laboratorio": 0.0,
+      "% Evaluaci\u00f3n completa": 0.0,
+      "% Derivar a hepatolog\u00eda": 0.0
+    },
+    {
+      "index": "Laboratorio mensual",
+      "reward_mean": -14.86,
+      "reward_std": 38.4,
+      "derivado_correcto": 67.18,
+      "descompensacion": 6.95,
+      "fin_seguimiento": 25.87,
+      "con_derivacion_innecesaria": 47.1,
+      "% Observar": 0.0,
+      "% Laboratorio": 89.52,
+      "% Evaluaci\u00f3n completa": 0.0,
+      "% Derivar a hepatolog\u00eda": 10.48
+    },
+    {
+      "index": "Lab. semestral",
+      "reward_mean": 4.51,
+      "reward_std": 23.79,
+      "derivado_correcto": 65.42,
+      "descompensacion": 7.88,
+      "fin_seguimiento": 26.7,
+      "con_derivacion_innecesaria": 18.07,
+      "% Observar": 75.79,
+      "% Laboratorio": 19.04,
+      "% Evaluaci\u00f3n completa": 0.0,
+      "% Derivar a hepatolog\u00eda": 5.17
+    },
+    {
+      "index": "Regla experta",
+      "reward_mean": 4.91,
+      "reward_std": 21.92,
+      "derivado_correcto": 63.52,
+      "descompensacion": 8.28,
+      "fin_seguimiento": 28.2,
+      "con_derivacion_innecesaria": 0.0,
+      "% Observar": 74.66,
+      "% Laboratorio": 18.71,
+      "% Evaluaci\u00f3n completa": 3.0,
+      "% Derivar a hepatolog\u00eda": 3.63
+    },
+    {
+      "index": "SARSA",
+      "reward_mean": 2.64,
+      "reward_std": 22.86,
+      "derivado_correcto": 64.98,
+      "descompensacion": 8.15,
+      "fin_seguimiento": 26.87,
+      "con_derivacion_innecesaria": 0.0,
+      "% Observar": 55.67,
+      "% Laboratorio": 36.17,
+      "% Evaluaci\u00f3n completa": 4.32,
+      "% Derivar a hepatolog\u00eda": 3.84
+    }
+  ],
+  "sensibilidad": [
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.05,
+      "gamma": 0.9,
+      "media": 1.5003888888888888,
+      "desv": 1.5218051557603443,
+      "min": -0.6323333333333333
+    },
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.05,
+      "gamma": 0.95,
+      "media": 1.4184444444444446,
+      "desv": 1.2956025791923529,
+      "min": 0.016666666666666666
+    },
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.05,
+      "gamma": 0.99,
+      "media": -0.48772222222222233,
+      "desv": 2.3999847774723,
+      "min": -3.6855
+    },
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.1,
+      "gamma": 0.9,
+      "media": -3.442055555555555,
+      "desv": 1.6831133482953182,
+      "min": -5.0408333333333335
+    },
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.1,
+      "gamma": 0.95,
+      "media": -2.3001666666666667,
+      "desv": 3.5912134852019446,
+      "min": -7.3455
+    },
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.1,
+      "gamma": 0.99,
+      "media": -0.4533888888888889,
+      "desv": 1.9387134065765126,
+      "min": -3.0803333333333334
+    },
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.3,
+      "gamma": 0.9,
+      "media": -10.443444444444445,
+      "desv": 5.964576878497433,
+      "min": -16.120833333333334
+    },
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.3,
+      "gamma": 0.95,
+      "media": -10.338055555555556,
+      "desv": 9.80436400975619,
+      "min": -23.630166666666668
+    },
+    {
+      "alpha_schedule": "constante",
+      "alpha_inicial": 0.3,
+      "gamma": 0.99,
+      "media": -0.9617222222222223,
+      "desv": 1.2508192673228906,
+      "min": -2.6481666666666666
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.05,
+      "gamma": 0.9,
+      "media": 3.5920555555555556,
+      "desv": 0.7208963599078545,
+      "min": 2.6515
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.05,
+      "gamma": 0.95,
+      "media": 1.8515,
+      "desv": 1.4423954034868525,
+      "min": -0.133
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.05,
+      "gamma": 0.99,
+      "media": 1.9328333333333332,
+      "desv": 0.6620141405002027,
+      "min": 1.0946666666666667
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.1,
+      "gamma": 0.9,
+      "media": 3.006888888888889,
+      "desv": 0.32467882515829843,
+      "min": 2.551833333333333
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.1,
+      "gamma": 0.95,
+      "media": 3.178388888888889,
+      "desv": 0.20821607070244477,
+      "min": 2.9031666666666665
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.1,
+      "gamma": 0.99,
+      "media": 2.6503333333333337,
+      "desv": 0.8263433843680779,
+      "min": 2.0255
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.3,
+      "gamma": 0.9,
+      "media": 2.3882222222222222,
+      "desv": 0.08660599728328347,
+      "min": 2.2885
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.3,
+      "gamma": 0.95,
+      "media": 2.967611111111111,
+      "desv": 0.3067547075715121,
+      "min": 2.5375
+    },
+    {
+      "alpha_schedule": "decreciente",
+      "alpha_inicial": 0.3,
+      "gamma": 0.99,
+      "media": 1.6786111111111108,
+      "desv": 0.11028333319340193,
+      "min": 1.5853333333333333
+    }
+  ],
+  "politica": {
+    "0-2 m\nsin alarma": {
+      "k=1 \u00b7 confirmado": "LAB",
+      "k=1 \u00b7 estimado": "OBS",
+      "k=2 \u00b7 confirmado": "LAB",
+      "k=2 \u00b7 estimado": "OBS",
+      "k=3 \u00b7 confirmado": "DERIV",
+      "k=3 \u00b7 estimado": "EVAL"
+    },
+    "0-2 m\nALARMA": {
+      "k=1 \u00b7 confirmado": "LAB",
+      "k=1 \u00b7 estimado": "OBS",
+      "k=2 \u00b7 confirmado": "LAB",
+      "k=2 \u00b7 estimado": "LAB",
+      "k=3 \u00b7 confirmado": "DERIV",
+      "k=3 \u00b7 estimado": "EVAL"
+    },
+    "3-5 m\nsin alarma": {
+      "k=1 \u00b7 confirmado": "LAB",
+      "k=1 \u00b7 estimado": "LAB",
+      "k=2 \u00b7 confirmado": "EVAL",
+      "k=2 \u00b7 estimado": "LAB",
+      "k=3 \u00b7 confirmado": "DERIV",
+      "k=3 \u00b7 estimado": "OBS"
+    },
+    "3-5 m\nALARMA": {
+      "k=1 \u00b7 confirmado": "LAB",
+      "k=1 \u00b7 estimado": "LAB",
+      "k=2 \u00b7 confirmado": "LAB",
+      "k=2 \u00b7 estimado": "LAB",
+      "k=3 \u00b7 confirmado": "DERIV",
+      "k=3 \u00b7 estimado": "EVAL"
+    },
+    "6-11 m\nsin alarma": {
+      "k=1 \u00b7 confirmado": "OBS",
+      "k=1 \u00b7 estimado": "LAB",
+      "k=2 \u00b7 confirmado": "LAB",
+      "k=2 \u00b7 estimado": "LAB",
+      "k=3 \u00b7 confirmado": "\u00b7",
+      "k=3 \u00b7 estimado": "OBS"
+    },
+    "6-11 m\nALARMA": {
+      "k=1 \u00b7 confirmado": "\u00b7",
+      "k=1 \u00b7 estimado": "LAB",
+      "k=2 \u00b7 confirmado": "EVAL",
+      "k=2 \u00b7 estimado": "EVAL",
+      "k=3 \u00b7 confirmado": "\u00b7",
+      "k=3 \u00b7 estimado": "EVAL"
+    },
+    "\u226512 m\nsin alarma": {
+      "k=1 \u00b7 confirmado": "\u00b7",
+      "k=1 \u00b7 estimado": "\u00b7",
+      "k=2 \u00b7 confirmado": "\u00b7",
+      "k=2 \u00b7 estimado": "LAB",
+      "k=3 \u00b7 confirmado": "\u00b7",
+      "k=3 \u00b7 estimado": "OBS"
+    },
+    "\u226512 m\nALARMA": {
+      "k=1 \u00b7 confirmado": "\u00b7",
+      "k=1 \u00b7 estimado": "\u00b7",
+      "k=2 \u00b7 confirmado": "\u00b7",
+      "k=2 \u00b7 estimado": "LAB",
+      "k=3 \u00b7 confirmado": "\u00b7",
+      "k=3 \u00b7 estimado": "EVAL"
+    }
+  }
+}

@@ -16,3 +16,4 @@ Thumbs.db
 
 # Modelos entrenados (se regeneran al ejecutar los notebooks)
 *.joblib
+*.npy
